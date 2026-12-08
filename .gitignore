@@ -1,0 +1,5 @@
+raw/
+out/
+site/v*/
+*.osm.pbf
+__pycache__/
